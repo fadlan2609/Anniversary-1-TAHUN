@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Museum Kenangan — Mas Fadlan & Hijri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- FILM GRAIN -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- REEL TRANSITION -->
+  <div class="reel-transition" id="reelTransition" aria-hidden="true"></div>
+
+  <!-- ============ SPLASH / TIKET ============ -->
+  <section class="screen splash" id="splash">
+    <div class="splash-bg" aria-hidden="true"></div>
+    <div class="splash-glow" aria-hidden="true"></div>
+
+    <div class="splash-inner">
+      <p class="splash-label">MUSEUM KENANGAN · EDISI SATU TAHUN</p>
+
+      <div class="ticket-stage" id="ticketStage">
+        <div class="splash-ticket" id="splashTicket" role="button" tabindex="0" aria-label="Buka tiket masuk museum">
+          <div class="ticket-half ticket-half-left" id="ticketLeft">
+            <div class="ticket-head">
+              <span class="ticket-dot"></span>
+              <span>ADMIT ONE</span>
+              <span class="ticket-code">NO. 01</span>
+            </div>
+            <div class="ticket-main">
+              <p class="ticket-kicker">MUSEUM KENANGAN SATU TAHUN</p>
+              <h1 class="ticket-title">Mas Fadlan<br />&amp; Hijri</h1>
+              <p class="ticket-sub">17 Desember 2025 — 17 Desember 2026</p>
+              <p class="ticket-name">Hijriani Fadhila Ningrum</p>
+            </div>
+            <div class="ticket-perf" aria-hidden="true"></div>
+            <div class="ticket-foot">
+              <span>Berlaku selamanya</span>
+              <span class="ticket-cta">TEKAN UNTUK MASUK →</span>
+            </div>
+          </div>
+
+          <div class="ticket-tear" id="ticketTear" aria-hidden="true">
+            <svg viewBox="0 0 40 400" preserveAspectRatio="none">
+              <path d="M20 0 L24 14 L16 28 L26 42 L15 58 L24 72 L17 86 L25 100 L16 114 L24 128 L15 142 L25 156 L17 170 L26 184 L15 198 L24 212 L16 226 L25 240 L17 254 L24 268 L15 282 L26 296 L16 310 L25 324 L17 338 L24 352 L16 366 L25 380 L18 394 L20 400"
+                    fill="none" stroke="#1ed760" stroke-width="1.5" opacity="0.8" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <p class="splash-hint" id="splashHint">Satu pengunjung. Satu tahun. Tekan tiketnya.</p>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <main class="experience" id="experience" hidden>
+
+    <header class="exp-top">
+      <div class="exp-brand">
+        <span class="brand-dot"></span>
+        <span>MUSEUM KENANGAN</span>
+      </div>
+      <div class="exp-progress">
+        <span id="expCounter">01 / 10</span>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+    </header>
+
+    <div class="pages" id="pages">
+
+      <!-- PAGE 1 -->
+      <section class="page" data-page="1" data-title="Dari Dulu Sampai Sekarang">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 01 — DARI DULU SAMPAI SEKARANG</p>
+          <h2 class="display-md">Kita berubah, tapi tetap sama.</h2>
+
+          <div class="surface-card slider-card">
+            <div class="before-after" id="baSlider">
+              <img src="assets/foto-terbaru.jpeg" alt="Foto terbaru" class="ba-img ba-after" />
+              <div class="ba-before-wrap" id="baBeforeWrap">
+                <img src="assets/foto-pertama.jpeg" alt="Foto pertama" class="ba-img ba-before" />
+              </div>
+              <span class="ba-tag ba-tag-left">DULU</span>
+              <span class="ba-tag ba-tag-right">SEKARANG</span>
+              <div class="ba-handle" id="baHandle" aria-hidden="true"></div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Geser foto" />
+            </div>
+          </div>
+
+          <div class="room-copy">
+            <p>Foto pertama kali pacaran. Masih kaku, tapi udah yakin.</p>
+            <p>Sekarang lihat lagi—ternyata wajahnya sama, cuma senyumnya makin bener.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 2 -->
+      <section class="page" data-page="2" data-title="Empat Strip Photobooth">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 02 — EMPAT STRIP PHOTOBOOTH</p>
+          <h2 class="display-md">Bukti bahwa kita tidak pernah bosan duduk berdempetan.</h2>
+
+          <div class="grid-4">
+            <article class="card photo-card" data-modal="assets/photobooth-1.jpeg" data-caption="Masih kaku, tapi udah nyaman.">
+              <span class="photo-num">STRIP 01</span>
+              <img src="assets/photobooth-1.jpeg" alt="Photobooth 1" />
+              <h3 class="title-md">Masih kaku, tapi udah nyaman.</h3>
+            </article>
+            <article class="card photo-card" data-modal="assets/photobooth-2.jpeg" data-caption="Yang ini Adek ketawa, Mas Fadlan ikut ketawa.">
+              <span class="photo-num">STRIP 02</span>
+              <img src="assets/photobooth-2.jpeg" alt="Photobooth 2" />
+              <h3 class="title-md">Yang ini Adek Senyumnya Cantik Kali, Mas Salting.</h3>
+            </article>
+            <article class="card photo-card" data-modal="assets/photobooth-3.jpeg" data-caption="Bingung pose apa, akhirnya ya gitu.">
+              <span class="photo-num">STRIP 03</span>
+              <img src="assets/photobooth-3.jpeg" alt="Photobooth 3" />
+              <h3 class="title-md">Bingung pose apa, akhirnya ya gitu.</h3>
+            </article>
+            <article class="card photo-card" data-modal="assets/photobooth-4.jpeg" data-caption="Bukti kalau 4 kali photobooth tetap belum cukup.">
+              <span class="photo-num">STRIP 04</span>
+              <img src="assets/photobooth-4.jpeg" alt="Photobooth 4" />
+              <h3 class="title-md">Bukti kalau 4 kali photobooth tetap belum cukup.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 3 -->
+      <section class="page page-dark" data-page="3" data-title="Malam di Atas Motor">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 03 — MALAM DI ATAS MOTOR</p>
+          <h2 class="display-md">Kota ini kecil. Tapi kalau boncengi Adek, jalannya jadi panjang.</h2>
+
+          <div class="motor-player">
+            <div class="video-wrap" id="motorVideoWrap">
+              <video id="motorVideo" poster="assets/motor-poster.jpeg" preload="metadata" playsinline>
+                <source src="assets/motor-1.mp4" type="video/mp4" />
+              </video>
+              <button class="video-play" id="motorPlay" aria-label="Putar video">▶</button>
+              <div class="video-caption" id="motorCaption">Malam pertama keliling kota.</div>
+            </div>
+
+            <aside class="pin-panel" id="pinPanel">
+              <p class="pin-label">Pilih malam</p>
+              <div class="pin-list" id="pinList">
+                <button class="pill pin-pill active" data-video="assets/motor-1.mp4" data-caption="Malam pertama keliling kota. Adek di belakang, lampu jalan kuning semua.">01 — Lampu kuning</button>
+                <button class="pill pin-pill" data-video="assets/motor-2.mp4" data-caption="Berhenti tanpa alasan. Anginnya enak, jadi ya berhenti.">02 — Berhenti tanpa alasan</button>
+                <button class="pill pin-pill" data-video="assets/motor-3.mp4" data-caption="Belokan yang Adek suka. Adek selalu bilang “ke sini lagi”.">03 — Belokan Adek</button>
+                <button class="pill pin-pill" data-video="assets/motor-4.mp4" data-caption="Angin dingin, Adek tetap ngobrol. Mas Fadlan dengar sambil senyum.">04 — Angin dingin</button>
+              </div>
+            </aside>
+          </div>
+
+          <p class="motor-counter">km malam yang tidak dihitung: ∞</p>
+        </div>
+      </section>
+
+      <!-- PAGE 4 -->
+      <section class="page" data-page="4" data-title="Bioskop Date">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 04 — BIOSKOP DATE</p>
+          <span class="badge-green">NOW SHOWING</span>
+          <h2 class="display-md">Filmnya apa, Mas Fadlan lupa. Yang diingat: Adek ada di sebelah.</h2>
+
+          <div class="card bio-card">
+            <div class="bio-ticket">
+              <p class="ticket-row"><span>ADMIT ONE</span><span>02</span></p>
+              <p class="ticket-name">Adek &amp; Mas Fadlan</p>
+              <p class="ticket-row"><span>DURASI</span><span>1 tahun</span></p>
+              <p class="ticket-row"><span>GENRE</span><span>Lucu, manis, sesekali bikin kesel</span></p>
+              <p class="ticket-row"><span>KURSI</span><span>sebelah-sebelahan</span></p>
+            </div>
+            <div class="bio-copy">
+              <img src="assets/bioskop.jpeg" alt="Bioskop" class="bio-img" />
+              <p>Bioskop pertama, popcorn pertama, Adek pertama.</p>
+              <p>Semua pertama—dan masih belum selesai.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 5 — PANGGUNG CASTING -->
+      <section class="page page-green casting-stage" data-page="5" data-title="Panggung Casting">
+        <div class="casting-spotlight" id="castingSpotlight" aria-hidden="true"></div>
+        <div class="page-inner">
+          <div class="casting-header">
+            <span class="badge-live"><span class="live-dot"></span>LIVE · PREMIERE MALAM INI</span>
+            <p class="exhibit-label on-green">KOLEKSI NO. 05 — PANGGUNG CASTING</p>
+            <h2 class="display-sm on-green">Adek bilang Mas Fadlan mirip Kim Young-kwang. Mas Fadlan tidak membantah.</h2>
+          </div>
+
+          <div class="casting-grid">
+            <article class="casting-card casting-lead">
+              <div class="casting-role-row">
+                <span class="casting-role">LEAD ROLE</span>
+                <span class="casting-badge">IDOL UTAMA</span>
+              </div>
+              <div class="casting-photo">
+                <img src="assets/adek.jpeg" alt="Adek" />
+                <span class="casting-glow" aria-hidden="true"></span>
+              </div>
+              <h3 class="casting-name">HIJRI</h3>
+              <p class="casting-note">versi Jang Won-young menurut Adek</p>
+            </article>
+
+            <article class="casting-card casting-support">
+              <div class="casting-role-row">
+                <span class="casting-role">SUPPORTING ROLE</span>
+                <span class="casting-badge">AKTOR PENDUKUNG</span>
+              </div>
+              <div class="casting-photo">
+                <img src="assets/fadlan.jpEg" alt="Mas Fadlan" />
+                <span class="casting-glow" aria-hidden="true"></span>
+              </div>
+              <h3 class="casting-name">MAS FADLAN</h3>
+              <p class="casting-note">versi Kim Young-kwang menurut Adek</p>
+            </article>
+          </div>
+
+          <div class="silhouette-row">
+            <div class="silhouette-card">
+              <div class="silhouette" aria-hidden="true">
+                <svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMid meet">
+                  <defs>
+                    <linearGradient id="silGrad1" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#1ed760" stop-opacity="0.9"/>
+                      <stop offset="100%" stop-color="#1ed760" stop-opacity="0.15"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="60" cy="48" r="26" fill="url(#silGrad1)"/>
+                  <path d="M18 160 C18 110 40 92 60 92 C80 92 102 110 102 160 Z" fill="url(#silGrad1)"/>
+                </svg>
+              </div>
+              <div class="silhouette-meta">
+                <p class="silhouette-name">JANG WON-YOUNG</p>
+                <p class="silhouette-sub">versi Adek</p>
+              </div>
+            </div>
+
+            <div class="silhouette-card">
+              <div class="silhouette" aria-hidden="true">
+                <svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMid meet">
+                  <defs>
+                    <linearGradient id="silGrad2" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#1ed760" stop-opacity="0.9"/>
+                      <stop offset="100%" stop-color="#1ed760" stop-opacity="0.15"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="60" cy="48" r="26" fill="url(#silGrad2)"/>
+                  <path d="M18 160 C18 110 40 92 60 92 C80 92 102 110 102 160 Z" fill="url(#silGrad2)"/>
+                </svg>
+              </div>
+              <div class="silhouette-meta">
+                <p class="silhouette-name">KIM YOUNG-KWANG</p>
+                <p class="silhouette-sub">versi Mas Fadlan</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="casting-actions">
+            <button class="btn btn-dark" id="btnSetuju">SETUJU</button>
+            <button class="btn btn-dark" id="btnSangatSetuju">SANGAT SETUJU</button>
+          </div>
+          <p class="casting-result" id="castingResult" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- PAGE 6 -->
+      <section class="page" data-page="6" data-title="Catatan Perbaikan">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 06 — SATU ITEM YANG BELUM SEMPURNA</p>
+          <h2 class="display-md">Mas Fadlan suka hampir semua hal dari Adek. Hampir.</h2>
+
+          <div class="card fix-card">
+            <p>Satu hal yang masih bikin Mas Fadlan mikir: Adek masih suka cakap kotor.</p>
+            <p>Bukan karena Adek kurang. Tapi karena Mas Fadlan sayang.</p>
+            <p>Jadi tahun kedua kita buka proyek kecil:</p>
+            <p class="fix-highlight">Kurangi kata kotor, tambah kata sayang.</p>
+
+            <div class="fix-actions">
+              <button class="btn btn-green" id="btnKataSayang">GANTI SATU KATA KOTOR DENGAN SATU KATA MANIS</button>
+              <span class="fix-counter">kata sayang: <strong id="kataSayangCount">0</strong></span>
+            </div>
+            <p class="fix-result" id="kataSayangResult" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 7 -->
+      <section class="page page-dark" data-page="7" data-title="Suara Mas Fadlan">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 07 — SUARA MAS FADLAN</p>
+          <h2 class="display-md">Ada suara yang cuma boleh Adek dengar.</h2>
+
+          <div class="voice-card">
+            <div class="voice-head">
+              <div class="voice-art" aria-hidden="true">🎙</div>
+              <div>
+                <p class="voice-title">Voice Note Mas Fadlan</p>
+                <p class="voice-sub">Direkam khusus buat Adek.</p>
+              </div>
+            </div>
+
+            <div class="waveform" id="waveform" aria-hidden="true"></div>
+
+            <div class="voice-controls">
+              <button class="np-play" id="btnVoicePlay" aria-label="Putar voice note">
+                <span id="voiceIcon">▶</span>
+              </button>
+              <span class="voice-time" id="voiceTime">0:00 / 0:00</span>
+            </div>
+
+            <audio id="voiceAudio" src="assets/voice-note.mp3" preload="metadata"></audio>
+          </div>
+
+          <div class="room-copy">
+            <p>Mas Fadlan bukan orang yang pandai ngomong panjang.</p>
+            <p>Jadi Mas Fadlan rekam ini.</p>
+          </div>
+          <p class="voice-after" id="voiceAfter" hidden>
+            Kalau Adek dengar ini, berarti Adek sudah sampai di ruang terakhir. Terima kasih sudah dengar suara Mas Fadlan.
+          </p>
+        </div>
+      </section>
+
+      <!-- PAGE 8 -->
+      <section class="page" data-page="8" data-title="Titip Pesan">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 08 — TITIP PESAN</p>
+          <h2 class="display-md">Adek boleh nitip pesan. Pesannya langsung sampai ke HP Mas Fadlan.</h2>
+
+          <div class="card wa-card">
+            <div class="chip-row" id="chipRow">
+              <button class="pill chip" data-chip="Mas Fadlan, Adek sayang.">Mas Fadlan, Adek sayang.</button>
+              <button class="pill chip" data-chip="Mas Fadlan, Adek kangen.">Mas Fadlan, Adek kangen.</button>
+              <button class="pill chip" data-chip="Adek janji kurangi kata kotor.">Adek janji kurangi kata kotor.</button>
+              <button class="pill chip" data-chip="Adek mau tahun kedua juga.">Adek mau tahun kedua juga.</button>
+            </div>
+
+            <textarea id="waPesan" class="text-input" rows="5" placeholder="Tulis apa saja. Pesan ini akan dikirim ke Mas Fadlan."></textarea>
+
+            <div class="wa-actions">
+              <button class="btn btn-green" id="btnKirimWA" disabled>KIRIM KE WHATSAPP MAS FADLAN</button>
+              <span class="wa-helper">Pesan ini tidak disimpan di website. Langsung ke WhatsApp.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 9 — SURAT & KAPSUL (REVISI) -->
+      <section class="page page-dark" data-page="9" data-title="Surat & Kapsul">
+        <div class="page-inner">
+          <p class="exhibit-label">KOLEKSI NO. 09 — SURAT &amp; KAPSUL</p>
+          <h2 class="display-sm">Ada surat untuk Adek. Dan ada surat yang belum boleh dibuka.</h2>
+
+          <article class="letter-card">
+            <p class="letter-greet">Adek,</p>
+
+            <p class="letter-typed" data-text="Mas Fadlan nggak pandai nulis panjang. Jadi ini apa adanya."></p>
+
+            <p class="letter-typed" data-text="Terima kasih sudah mau duduk di belakang motor malam-malam, walaupun anginnya dingin dan Mas Fadlan jarang ngajak ngobrol. Adek tetap di situ."></p>
+
+            <p class="letter-typed" data-text="Terima kasih sudah mau foto empat kali di photobooth, walaupun pose kita makin lama makin aneh. Mas Fadlan suka yang aneh-aneh itu."></p>
+
+            <p class="letter-typed" data-text="Terima kasih sudah duduk sebelah Mas Fadlan di bioskop. Filmnya Mas Fadlan lupa, tapi yang Mas Fadlan ingat: Adek ada di kursi sebelah, dan itu cukup."></p>
+
+            <p class="letter-typed" data-text="Mas Fadlan tahu Adek belum sempurna. Mas Fadlan juga belum. Masih ada kata-kata yang belum Mas Fadlan suka, masih ada hal yang bikin kita berantem kecil. Tapi Mas Fadlan nggak pernah pengen berhenti di sini."></p>
+
+            <p class="letter-typed" data-text="Kalau nanti kita ribut lagi, inget aja: Mas Fadlan sayang. Bukan karena Adek sempurna, tapi karena Adek Adek."></p>
+
+            <p class="letter-typed" data-text="Tahun kedua kita bikin lebih pelan. Lebih lucu. Lebih sayang. Mas Fadlan mau lewatin itu bareng Adek."></p>
+
+            <p class="letter-sign">— Mas Fadlan</p>
+          </article>
+
+          <article class="capsule-card">
+            <p class="capsule-label">KAPSUL 17.12.2027</p>
+            <p class="capsule-countdown" id="capsuleCountdown">Menghitung…</p>
+
+            <div class="capsule-letter">
+              <p class="capsule-greet">Adek,</p>
+              <p>Kalau Adek buka ini, berarti kita udah 2 tahun.</p>
+              <p>Mas Fadlan nggak tahu kita udah sejauh apa, udah berapa kali ribut, udah berapa kali baikan. Tapi Mas Fadlan mau Adek tahu satu hal yang ditulis malam ini, waktu kita masih 1 tahun:</p>
+              <p class="capsule-emphasis">Mas Fadlan masih sayang. Mungkin lebih.</p>
+              <p>Kalau ternyata kita masih bareng, Mas Fadlan seneng. Kalau ternyata kita udah nggak bareng, Mas Fadlan tetap seneng pernah punya Adek di tahun pertama yang paling aneh dan paling lucu.</p>
+              <p>Jangan lupa makan. Jangan lupa tidur. Jangan lupa kalau pernah ada Mas Fadlan yang sayang banget sama Adek.</p>
+              <p class="capsule-sign">— Mas Fadlan, 17 Desember 2026</p>
+            </div>
+
+            <button class="btn btn-outline" id="btnKapsul" disabled>BUKA KAPSUL</button>
+            <p class="capsule-note">Kalau dibuka lebih cepat, Mas Fadlan tahu.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PAGE 10 -->
+      <section class="page page-green page-closing" data-page="10" data-title="Penutup">
+        <div class="page-inner page-center">
+          <p class="exhibit-label on-green">TERIMA KASIH</p>
+          <h2 class="display-sm on-green">Terima kasih sudah 365 hari, Adek. Tiket tahun kedua sudah dicetak. Berangkat lagi?</h2>
+          <div class="closing-actions">
+            <button class="btn btn-dark" id="btnCelebrate">CELEBRATE</button>
+            <button class="btn btn-outline-dark" id="btnUlangi">ULANGI DARI AWAL</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <nav class="exp-nav" aria-label="Navigasi ruang">
+      <button class="nav-btn" id="navPrev" aria-label="Ruang sebelumnya">←</button>
+      <div class="dots" id="dots" role="tablist"></div>
+      <button class="nav-btn nav-btn-green" id="navNext" aria-label="Ruang berikutnya">→</button>
+    </nav>
+
+    <div class="now-playing" id="nowPlaying">
+      <div class="np-left">
+        <div class="np-art" aria-hidden="true">♪</div>
+        <div class="np-meta">
+          <p class="np-title" id="npTitle">Lagu Kita</p>
+          <p class="np-artist">Mas Fadlan &amp; Adek</p>
+        </div>
+      </div>
+      <div class="np-center">
+        <button class="np-play" id="npPlay" aria-label="Putar lagu">▶</button>
+      </div>
+      <div class="np-right">
+        <span class="np-time" id="npTime">0:00 / 0:00</span>
+        <div class="np-bar"><div class="np-bar-fill" id="npBarFill"></div></div>
+      </div>
+      <audio id="laguAudio" src="assets/lagu-kita.mp3" preload="metadata"></audio>
+    </div>
+
+  </main>
+
+  <!-- MODAL FOTO -->
+  <div class="modal" id="photoModal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Tutup">✕</button>
+      <img id="modalImg" src="" alt="" />
+      <p id="modalCaption"></p>
+    </div>
+  </div>
+
+  <!-- CONFETTI -->
+  <canvas id="confetti" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
